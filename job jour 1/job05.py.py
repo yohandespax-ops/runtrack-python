@@ -1,0 +1,8 @@
+alphabet = "" \
+"zyxwvutsrqponmlkjihgfedcba"
+
+print(alphabet)
+
+
+
+
